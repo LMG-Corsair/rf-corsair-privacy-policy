@@ -29,4 +29,4 @@ Changes to This Policy
 We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
 
 Contact Us
-If you have any questions about this Privacy Policy, you can contact us at: lmgcorsair@gmail.com
+If you have any questions about this Privacy Policy, you can contact us at: lmgcorsair \ atmark \ gmail.com
